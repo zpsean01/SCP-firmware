@@ -1,0 +1,4 @@
+# ninja log v7
+3	149	8086788236291868	CMakeFiles/foo.dir/foo.c.obj	6cafb1de2567736c
+22	193	8086788236475755	CMakeFiles/boo.dir/main.c.obj	1b66525d54abd2b5
+151	709	8086788237763676	libfoo.a	b49622eb12fe9aa6

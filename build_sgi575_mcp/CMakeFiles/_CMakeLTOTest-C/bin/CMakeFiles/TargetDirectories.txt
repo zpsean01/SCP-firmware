@@ -1,0 +1,4 @@
+D:/programming/SCP-firmware/build_sgi575_mcp/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/foo.dir
+D:/programming/SCP-firmware/build_sgi575_mcp/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/boo.dir
+D:/programming/SCP-firmware/build_sgi575_mcp/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/edit_cache.dir
+D:/programming/SCP-firmware/build_sgi575_mcp/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/rebuild_cache.dir
